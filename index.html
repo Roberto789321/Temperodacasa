@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+  
+<head>
+
+  <meta charset="UTF-8">
+  <title>Cardápio - Tempero da Casa</title>
+  <header class="topo">
+  <img src="bela mesa.jpg" alt="Logotipo" class="logo" style="width: 250px;">
+  
+</header>
+  
+  <style>
+  body {
+  
+  font-family: Arial, sans-serif;
+  margin: 0;
+  
+  background-image: url("fundo.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  }
+
+.topo{
+   width: 100%;
+   background-color: #030300;
+   text-align: center;
+   padding: 20px 0;
+}
+
+.logo{
+  width: 1200px;
+  height: 220px;
+  object-fit: contain;
+  
+}
+
+.topo {
+  background: transparent;
+  text-align: center;
+  color: rgb(245, 200, 3);
+  }
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  }
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  margin-top:0;
+  border-top-left-radius:0;
+  border-top-right-radius:0;
+
+  background-color: rgb(0, 0, 0);
+  border-radius: 20px;
+
+  }
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  gap: 20px;
+  }
+
+.item:nth-child(even) {
+  flex-direction: row-reverse;
+  }
+
+.item img {
+  width: 250px;
+  border-radius: 10px;
+  }
+
+.texto {
+  flex: 1;
+  }
+
+.titulo {
+    font-size: 28px;
+      color: #f58c02;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .banner-secao{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    margin:0;
+}
+
+.banner-secao img{
+    width:100%;
+    height:auto;
+    display:block;
+    border-radius:15px;
+}
+
+    .descricao {
+      font-size: 16px;
+      margin-bottom: 10px;
+      color: white;
+    }
+
+    .preco {
+      font-size: 28px;
+      color: #ffd700;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    /* AVALIAÇÃO INTERATIVA */
+
+.avaliacao-cardapio{
+  margin:60px auto 20px auto;
+  padding:30px;
+
+  max-width:600px;
+
+  background:#111;
+
+  border:2px solid #ffd700;
+
+  border-radius:20px;
+
+  text-align:center;
+
+  box-shadow:
+  0 0 20px rgba(255,215,0,0.20);
+}
+
+.avaliacao-cardapio h2{
+
+  color:#ffd700;
+
+  font-size:32px;
+
+  margin-bottom:10px;
+}
+
+.avaliacao-cardapio p{
+
+  color:#fff;
+
+  font-size:18px;
+
+  margin-bottom:20px;
+}
+
+.estrelas-input{
+
+  direction:rtl;
+
+  unicode-bidi:bidi-override;
+}
+
+.estrelas-input input{
+
+  display:none;
+}
+
+.estrelas-input label{
+
+  font-size:45px;
+
+  color:#555;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.estrelas-input label:hover,
+.estrelas-input label:hover ~ label,
+.estrelas-input input:checked ~ label{
+
+  color:#ffd700;
+
+  transform:scale(1.1);
+}
+
+.media-avaliacao{
+
+  margin-top:20px;
+
+  color:#fff;
+
+  font-size:22px;
+}
+
+.media-avaliacao span{
+
+  color:#ffd700;
+
+  font-weight:bold;
+}
+
+.total-avaliacoes{
+
+  color:#bbb;
+
+  margin-top:8px;
+
+  font-size:16px;
+}
+
+.botao-enviar{
+
+  margin-top:25px;
+
+  background:#ffd700;
+
+  color:#000;
+
+  border:none;
+
+  padding:14px 28px;
+
+  border-radius:12px;
+
+  font-size:18px;
+
+  font-weight:bold;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.botao-enviar:hover{
+
+  background:#f58c02;
+
+  transform:scale(1.05);
+}
+
+    @media (max-width: 768px) {
+      .item {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .item:nth-child(even) {
+        flex-direction: column;
+      }
+
+      .item img {
+        width: 100%;
+      }
+    }
+      </style>
+      </head>
+      <body>
+
+      <header class="topo">
+      <img src="logo.png" alt="Tempero da Casa" class="logo">
+      </header>
+
+      <div class="container">
+
+      <div class="item">
+      <img src="costela.jpg" alt="Costela">
+      <div class="texto">
+      <div class="titulo">Costela Barbecue</div>
+      <div class="descricao">
+      Costela suculenta assada lentamente, coberta com molho barbecue especial da casa.
+      </div>
+      <div class="preco">R$ 39,90</div>
+      </div>
+      </div>
+
+      <div class="item">
+      <img src="feijoada.jpg" alt="Feijoada">
+      <div class="texto">
+      <div class="titulo">Feijoada</div>
+      <div class="descricao">
+      Tradicional feijoada brasileira com arroz, couve, farofa e laranja.
+      </div>
+      <div class="preco">R$ 42,90</div>
+      </div>
+      </div>
+
+      <div class="item">
+      <img src="baiao.jpg" alt="Baião de Dois">
+      <div class="texto">
+      <div class="titulo">Baião de Dois</div>
+      <div class="descricao">
+      Clássico nordestino com arroz, feijão verde e queijo coalho.
+      </div>
+      <div class="preco">R$ 35,50</div>
+      </div>
+      </div>
+
+      <div class="item">
+      <img src="bife.jpg" alt="Bife Acebolado">
+      <div class="texto">
+      <div class="titulo">Bife Acebolado</div>
+      <div class="descricao">
+      Bife grelhado com cebolas caramelizadas, arroz, feijão e fritas.
+      </div>
+      <div class="preco">R$ 29,90</div>
+      </div>
+      </div>
+  
+      <div class="item">
+      <img src="esc.jpg" alt="Esc">
+      <div class="texto">
+      <div class="titulo">Escondidinho de Carne</div>
+      <div class="descricao">
+      Purê de mandioca cremoso recheado com carne moida bem temperada, finalizado com queijo gratinado ao forno.
+      </div>
+      <div class="preco">R$ 32,90</div>
+      </div>
+      </div>
+
+     <div class="item">
+     <img src="frango.jpg" alt="frango">
+     <div class="texto">
+     <div class="titulo">Parmegiana de frango</div>
+     <div class="descricao">
+     Filé de frango empanado e crocante, coberto com molho de tomate especial e queijo derretido, acompanhado de arroz e fritas.
+     </div>
+     <div class="preco">R$ 31,50</div>
+     </div>
+     </div>
+
+     <div class="item">
+     <img src="str.jpg" alt="str">
+     <div class="texto">
+     <div class="titulo">Strogonoff de Carne</div>
+     <div class="descricao">
+     Tiras de Carne Macias Envolvidas em Molho Cremoso e Saboroso, Servidas com Arroz Branco e Batata Palha crocante.
+     </div>
+     <div class="preco">R$ 29,90</div>
+     </div>
+     </div>
+
+     <div class="item">
+     <img src="salmao.jpg" alt="salmao">
+     <div class="texto">
+     <div class="titulo">Salmão Grelhado</div>
+     <div class="descricao">
+     Posta de Salmão Grelhada no Ponto Ideal, Suculenta e Temperada com Ervas Finas, Acompanhada de Legumes e Arroz.
+     </div>
+     <div class="preco">R$ 55,70</div>
+     </div>
+     </div>
+
+<!-- ABA DE BEBIBAS -->
+
+      <div class="banner-secao">
+      <img src="bebidas.png" alt="Bebidas">
+      </div>
+
+      <div class="item">
+      <div class="texto">
+      <div class="titulo">Coca-Cola</div>
+      <div class="descricao">
+      2 L
+      </div>
+      <div class="preco">R$ 10,90</div>
+      </div>
+      </div>
+
+      <div class="item">
+      <div class="texto">
+      <div class="titulo">Pepsi</div>
+      <div class="descricao">
+      2,5 L
+      </div>
+      <div class="preco">R$ 9,00</div>
+      </div>
+      </div>
+
+        <div class="item">
+      <div class="texto">
+      <div class="titulo">Sprite</div>
+      <div class="descricao">
+      2 L
+      </div>
+      <div class="preco">R$ 9,00</div>
+      </div>
+      </div>
+
+        <div class="item">
+      <div class="texto">
+      <div class="titulo">Fanta Laranja</div>
+      <div class="descricao">
+      2 L
+      </div>
+      <div class="preco">R$ 10,90</div>
+      </div>
+      </div>
+
+      <div class="item">
+      <div class="texto">
+      <div class="titulo">Água</div>
+      <div class="descricao">
+      400 ML
+      </div>
+      <div class="preco">R$ 5,90</div>
+      </div>
+      </div>
+
+      <div class="item">
+      <div class="texto">
+      <div class="titulo">Pepsi lata</div>
+      <div class="descricao">
+      350 ML
+      </div>
+      <div class="preco">R$ 6,00</div>
+      </div>
+      </div>
+
+        <div class="item">
+      <div class="texto">
+      <div class="titulo">Coca-Cola lata</div>
+      <div class="descricao">
+      400 ML
+      </div>
+      <div class="preco">R$ 6,00</div>
+      </div>
+      </div>
+
+<!-- ABA DE BEBIBA ALCOÓLICAS -->
+
+      <div class="banner-secao">
+      <img src="bebidas-alcoolicas.png" alt="Bebidas Alcoólicas">
+      </div>
+
+      <div class="item">
+      <div class="texto">
+      <div class="titulo">Proibida</div>
+      <div class="descricao">
+      1 L
+      </div>
+      <div class="preco">R$ 14,00</div>
+      </div>
+      </div>
+
+      <div class="item">
+      <div class="texto">
+      <div class="titulo">Skol</div>
+      <div class="descricao">
+      1 L
+      </div>
+      <div class="preco">R$ 13,00</div>
+      </div>
+      </div>
+
+        <div class="item">
+      <div class="texto">
+      <div class="titulo">Heineken</div>
+      <div class="descricao">
+      1 L
+      </div>
+      <div class="preco">R$ 17,00</div>
+      </div>
+      </div>
+
+        <div class="item">
+      <div class="texto">
+      <div class="titulo">Corona</div>
+      <div class="descricao">
+      1 L
+      </div>
+      <div class="preco">R$ 14,00</div>
+      </div>
+      </div>
+
+<!-- AVALIAÇÃO INTERATIVA -->
+
+<div class="avaliacao-cardapio">
+
+<h2>Avalie sua experiência</h2>
+
+<p>
+Sua opinião é muito importante para nós ❤️
+</p>
+
+<div class="estrelas-input">
+
+<input type="radio" id="estrela5" name="estrela">
+<label for="estrela5">★</label>
+
+<input type="radio" id="estrela4" name="estrela">
+<label for="estrela4">★</label>
+
+<input type="radio" id="estrela3" name="estrela">
+<label for="estrela3">★</label>
+
+<input type="radio" id="estrela2" name="estrela">
+<label for="estrela2">★</label>
+
+<input type="radio" id="estrela1" name="estrela">
+<label for="estrela1">★</label>
+
+</div>
+
+<div class="media-avaliacao">
+Média atual:
+<span>4,6/5</span>
+</div>
+
+<div class="total-avaliacoes">
+Baseado em 128 avaliações
+</div>
+
+<button class="botao-enviar">
+Enviar Avaliação
+</button>
+
+</div>
+
+ </div>
+
+<script>
+
+let totalAvaliacoes = 128;
+let somaAvaliacoes = 4.6 * 128;
+
+const estrelas = document.querySelectorAll('input[name="estrela"]');
+const mediaTexto = document.querySelector('.media-avaliacao span');
+const totalTexto = document.querySelector('.total-avaliacoes');
+const botao = document.querySelector('.botao-enviar');
+let notaSelecionada = 0;
+
+estrelas.forEach((estrela) => {
+  estrela.addEventListener('change', () => {
+
+    notaSelecionada = Number(
+      estrela.id.replace('estrela', '')
+    );
+
+  });
+
+});
+
+botao.addEventListener('click', () => {
+  if(notaSelecionada === 0){
+    alert("Selecione uma nota antes de enviar!");
+
+    return;
+  }
+
+  totalAvaliacoes++;
+  somaAvaliacoes += notaSelecionada;
+  let novaMedia = (
+    somaAvaliacoes / totalAvaliacoes
+  ).toFixed(1);
+
+  mediaTexto.textContent = `${novaMedia}/5`;
+
+  totalTexto.textContent =
+  `Baseado em ${totalAvaliacoes} avaliações`;
+
+  alert("Avaliação enviada com sucesso ❤️");
+
+});
+
+</script>
+
+</body>
+</html>
